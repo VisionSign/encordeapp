@@ -16,6 +16,8 @@
 
 ## Aparelhos
 
+**Posso desinstalar o app?** Antes, exporte suas cenas. No Android, desinstalar apaga tudo o que está guardado no aparelho. Veja [Atualizar sem perder nada](ATUALIZAR.md).
+
 **Funciona no Mac ou no iPhone?** O acesso antecipado é para Windows e Android. [Entre na lista](https://www.encordelive.com/#lista) para saber das outras versões.
 
 **Por que o app não está na loja?** O cadastro nas lojas está em andamento. Enquanto isso, você baixa pela nossa página, e os arquivos ficam neste repositório.

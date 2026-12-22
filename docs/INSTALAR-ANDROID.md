@@ -66,4 +66,6 @@ Alguns celulares pedem uma liberação a mais, pelo modo desenvolvedor. É um re
 
 Imagens ilustrativas. Os textos podem mudar um pouco conforme a versão e a marca do aparelho. Ficou em dúvida? Mande um print no [WhatsApp](https://wa.me/5541984490705).
 
+**Já tem o Encorde Live instalado?** Instale por cima, sem desinstalar. Veja [Atualizar sem perder nada](ATUALIZAR.md).
+
 **Próximo passo:** [Primeiros passos](PRIMEIROS-PASSOS.md)

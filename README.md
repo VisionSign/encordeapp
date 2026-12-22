@@ -56,6 +56,7 @@ O Windows e o Android pedem a sua confirmação para instalar. É esperado, e o 
 |---|---|
 | [Instalar no Windows](docs/INSTALAR-WINDOWS.md) | Do download ao primeiro acesso no computador |
 | [Instalar no Android](docs/INSTALAR-ANDROID.md) | Do download ao primeiro acesso no celular ou tablet |
+| [Atualizar sem perder nada](docs/ATUALIZAR.md) | Como trocar de versão ou de aparelho e levar suas cenas |
 | [Primeiros passos](docs/PRIMEIROS-PASSOS.md) | Da conta criada até a primeira música tocando |
 | [Dúvidas](docs/DUVIDAS.md) | Teste, licença, som, teclado e aparelhos |
 | [Novidades](NOVIDADES.md) | O que mudou em cada versão |

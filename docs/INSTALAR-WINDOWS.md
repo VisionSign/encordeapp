@@ -46,4 +46,6 @@ O Encorde instala e abre sozinho, sem pedir senha de administrador. Nas próxima
 
 Imagens ilustrativas. Os textos podem mudar um pouco conforme a versão do Windows e do navegador.
 
+**Já tem o Encorde Live instalado?** Instale por cima, sem desinstalar. Veja [Atualizar sem perder nada](ATUALIZAR.md).
+
 **Próximo passo:** [Primeiros passos](PRIMEIROS-PASSOS.md)

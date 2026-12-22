@@ -2,7 +2,7 @@
 
 [Voltar ao início](README.md)
 
-## 0.2.0 · Acesso antecipado (em breve)
+## 0.2.1 · Acesso antecipado (em breve)
 
 A primeira versão aberta ao público, para Windows e Android.
 
@@ -13,6 +13,7 @@ A primeira versão aberta ao público, para Windows e Android.
 - Cenas, partes da música, playlists e a tela Play para o palco
 - Música MIDI para tocar junto, usando os timbres da cena
 - Teclado MIDI por USB nos dois sistemas e por Bluetooth no Android
+- Cópia das suas cenas em um arquivo, com os ajustes não salvos, para [trocar de aparelho sem perder nada](docs/ATUALIZAR.md)
 - App em português, inglês e espanhol
 
 Como é uma versão de acesso antecipado, você pode encontrar algo a melhorar. [Conte para a gente](https://wa.me/5541984490705).
