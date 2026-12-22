@@ -12,12 +12,14 @@ Baixe a versão nova pela [página do acesso antecipado](https://www.encordelive
 
 Durante o teste gratuito, suas cenas ficam só no aparelho. A cópia é o que traz tudo de volta.
 
+> **Android, até a versão 0.2.1:** com muitas cenas e sons, o app pode fechar ao salvar o arquivo e deixar uma cópia vazia. Seus dados no app não se perdem, mas a cópia não serve. Instale a versão 0.2.2 ou mais nova por cima e só então faça a cópia.
+
 1. No menu do app, abra **Configurações** e depois **Dados**.
 2. Toque em **EXPORTAR** e deixe em **TUDO (cópia completa)**.
 3. Se aparecer que há cenas com ajustes não salvos, deixe a opção marcada. Cada uma vai como uma cena a mais.
 4. Toque em **SALVAR ARQUIVO** e guarde o arquivo fora do app, na pasta Downloads ou no Google Drive.
 
-Confira se o arquivo está lá antes de desinstalar. O nome começa com **Encorde-configuracao**.
+Confira se o arquivo está lá antes de desinstalar. O nome começa com **Encorde-configuracao** e o tamanho não pode ser zero.
 
 Os arquivos de som não vão na cópia. Eles continuam na pasta onde você os guardou. Em um aparelho novo, copie essa pasta também.
 
