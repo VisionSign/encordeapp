@@ -8,7 +8,7 @@ O Encorde Live é um app para quem toca teclado ao vivo, no culto, no show ou no
 
 **[Baixar e testar por 30 dias, grátis](https://www.encordelive.com/acesso-antecipado)** · [Como instalar](#como-instalar) · [Primeiros passos](docs/PRIMEIROS-PASSOS.md) · [Dúvidas](docs/DUVIDAS.md) · [WhatsApp](https://wa.me/5541984490705)
 
-> **O download abre em breve.** A página de acesso antecipado traz os botões para baixar e o código que libera os 30 dias. Sem o código, o teste é de 7 dias. Não pede cartão.
+> **O download está aberto.** A página de acesso antecipado traz os botões para baixar e o código que libera os 30 dias. Sem o código, o teste é de 7 dias. Não pede cartão.
 
 ![Mixer do Encorde Live com a cena Abertura do culto: Piano, Pad, Cordas, Rhodes, Baixo e Órgão, um em cada canal](imagens/mixer.webp)
 

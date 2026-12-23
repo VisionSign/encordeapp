@@ -2,7 +2,7 @@
 
 [Voltar ao início](README.md)
 
-## 0.2.2 · Acesso antecipado (em breve)
+## 0.2.2 · Acesso antecipado (22/12/2026)
 
 A primeira versão aberta ao público, para Windows e Android.
 
