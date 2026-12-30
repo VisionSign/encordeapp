@@ -2,6 +2,23 @@
 
 [Voltar ao início](README.md)
 
+## 0.2.4 · Acesso antecipado
+
+**Android**
+
+- **Menos estalos:** em **Conexões**, a **Reserva** dá mais folga ao aparelho. Se ouvir estalos, escolha 30 ms
+- **Notas sumindo com o pedal:** com a Reserva em 30 ms, use **Manter notas** em **Limite de notas**
+- **Sugestão para o som:** depois de tocar, o app pode sugerir um ajuste. Nada muda sem o seu toque
+- O Buffer escolhido fica guardado no aparelho
+- Ao reinstalar, o app ajuda a religar os sons das cenas à sua pasta. Na tela Play, o triângulo do canal também faz isso
+
+**Windows e Android**
+
+- Canais desligados não gastam mais processamento
+- Link para excluir a conta, no Perfil
+
+Para atualizar, [instale por cima, sem desinstalar](docs/ATUALIZAR.md).
+
 ## 0.2.2 · Acesso antecipado (22/12/2026)
 
 A primeira versão aberta ao público, para Windows e Android.
