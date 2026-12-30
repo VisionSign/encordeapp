@@ -29,7 +29,7 @@ Os arquivos de som não vão na cópia. Eles continuam na pasta onde você os gu
 2. Abra **Configurações**, **Dados**, toque em **IMPORTAR** e escolha o arquivo.
 3. Confira o resumo e confirme.
 4. O app avisa se há sons sem arquivo. Toque em **ESCOLHER A PASTA DOS SONS** e aponte a pasta onde eles estão.
-5. Os sons a restaurar já vêm marcados. Confirme a importação.
+5. No **Windows**, os sons a restaurar já vêm marcados: confirme a importação. No **Android**, a partir da 0.2.4, o app reconecta os sons sozinho e avisa quando termina.
 
 Depois, abra as cenas do show e toque algumas notas em cada uma.
 

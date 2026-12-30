@@ -2,7 +2,7 @@
 
 [Voltar ao início](README.md)
 
-## 0.2.4 · Acesso antecipado
+## 0.2.4 · Acesso antecipado (30/12/2026)
 
 **Android**
 
@@ -14,8 +14,8 @@
 
 **Windows e Android**
 
-- Canais desligados não gastam mais processamento
-- Link para excluir a conta, no Perfil
+- As notas de canais desligados não gastam mais processamento. Se você ligar um canal com a tecla já apertada, toque a tecla de novo para ouvi-lo
+- Link **Excluir minha conta**, no Perfil
 
 Para atualizar, [instale por cima, sem desinstalar](docs/ATUALIZAR.md).
 

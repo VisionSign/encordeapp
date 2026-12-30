@@ -30,7 +30,7 @@
 
 **Não sai som.** Quase sempre é um canal sem timbre, um canal no mute ou a saída de áudio errada. Veja [Não sai som](https://www.encordelive.com/pt/help/no-sound).
 
-**O som estala.** Use cabo em vez de Bluetooth para ouvir e alivie a cena. Veja [Estalos, chiados e cortes](https://www.encordelive.com/pt/help/crackling-dropouts).
+**O som estala.** Use cabo em vez de Bluetooth para ouvir e alivie a cena. No Android, a partir da 0.2.4, escolha 30 ms em **Reserva**, na tela **Conexões**. Veja [Estalos, chiados e cortes](https://www.encordelive.com/pt/help/crackling-dropouts).
 
 **O teclado não aparece.** Confira se o cabo USB passa dados, porque alguns só carregam. Veja [O controlador MIDI não aparece](https://www.encordelive.com/pt/help/controller-not-showing).
 
