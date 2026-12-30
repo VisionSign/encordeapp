@@ -12,7 +12,7 @@
 
 **O app diz que este aparelho já usou o teste gratuito.** O teste vale uma vez por conta e uma vez por aparelho. Se você acha que houve um engano, [fale com a gente](https://wa.me/5541984490705).
 
-**Posso testar no computador e no celular?** Sim, nos dois ao mesmo tempo, com a mesma conta. O teste vale em até 2 aparelhos. As cenas de um não aparecem sozinhas no outro, porque a sincronização não faz parte do teste.
+**Posso testar no computador e no celular?** Sim, nos dois ao mesmo tempo, com a mesma conta. O teste vale em até 2 aparelhos. Para levar suas cenas e playlists de um para o outro, abra **Configurações** > **Dados** e use **Sincronizar agora** nos dois. Os arquivos de som não vão junto: coloque-os em cada aparelho.
 
 ## Aparelhos
 
